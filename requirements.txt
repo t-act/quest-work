@@ -1,0 +1,3 @@
+# Python dependencies for quest-work
+numpy==1.24.0
+matplotlib==3.9.4
